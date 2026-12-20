@@ -214,10 +214,19 @@ code {
   align-items: center;
 }
 
+.hero-grid > *,
+.snapshot-grid > *,
+.skills-two-col > *,
+.projects-grid > *,
+.credentials-grid > * {
+  min-width: 0;
+}
+
 .status-pill {
   display: inline-flex;
   align-items: center;
   gap: 9px;
+  max-width: 100%;
   font-size: 0.82rem;
   font-weight: 500;
   color: var(--text-muted);
@@ -229,6 +238,7 @@ code {
 }
 
 .pulse-dot {
+  flex-shrink: 0;
   width: 8px;
   height: 8px;
   border-radius: 50%;
@@ -310,6 +320,8 @@ code {
 
 /* Terminal Card */
 .terminal-card {
+  width: 100%;
+  max-width: 100%;
   background: #0d1320;
   color: #e2e8f0;
   border: 1px solid rgba(148, 163, 184, 0.2);
@@ -941,6 +953,16 @@ code {
 
   .btn-ghost-sm {
     display: none;
+  }
+
+  .status-pill {
+    border-radius: 12px;
+    font-size: 0.78rem;
+  }
+
+  .terminal-body {
+    font-size: 0.75rem;
+    padding: 14px;
   }
 
   .section {
