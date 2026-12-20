@@ -82,7 +82,7 @@ body {
   top: -180px;
   left: 50%;
   transform: translateX(-50%);
-  width: 920px;
+  width: min(920px, 100vw);
   height: 440px;
   z-index: -1;
   background: radial-gradient(ellipse at center, rgba(47, 129, 247, 0.17), rgba(34, 211, 238, 0.05) 55%, transparent 75%);
